@@ -2,4 +2,4 @@ Welcome to the wwe-cards wiki!
 Code link: https://stackblitz.com/edit/wwe-cards
 
 Demo of game projects:
-blog.boylazy.com/games
+http://blog.boylazy.com/games/
